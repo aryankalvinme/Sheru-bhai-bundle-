@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5,000+ Sheru Bhai Reels Bundle — Nexora Store</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Bricolage Grotesque', 'sans-serif'],
+            sans: ['DM Sans', 'sans-serif'],
+          },
+          colors: {
+            bgbase: '#0C0C0E',
+            panel: '#151519',
+            edge: '#26262C',
+            ambercta: '#F5B800',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: #0C0C0E;
+      color: #F4F4F5;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Bricolage Grotesque', sans-serif;
+    }
+    .cta-primary {
+      background-color: #F5B800;
+      color: #09090B;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+    .cta-primary:hover {
+      background-color: #FFD029;
+      transform: translateY(-1px);
+    }
+    .cta-primary:active {
+      transform: scale(0.99);
+    }
+    @keyframes pulseBorder {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.45); }
+      50% { box-shadow: 0 0 0 6px rgba(244, 63, 94, 0); }
+    }
+    .bomb-pulse {
+      animation: pulseBorder 1.5s infinite;
+    }
+    @keyframes tickerDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .live-dot {
+      animation: tickerDot 1.2s infinite;
+    }
+    .video-reel-frame {
+      aspect-ratio: 9 / 16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-reel-frame video,
+    .video-reel-frame iframe {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body class="antialiased pb-28 sm:pb-24">
+
+  <!-- TOP EMERGENCY FOMO BAR -->
+  <div class="bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 text-white text-[11px] sm:text-xs font-bold py-1.5 px-3 text-center flex items-center justify-center gap-2 flex-wrap">
+    <span class="inline-flex items-center gap-1.5">
+      <span class="w-2 h-2 rounded-full bg-white live-dot"></span>
+      <span>FLASH OFFER ENDING:</span>
+    </span>
+    <span>Price jumps ₹99 → ₹999 in <span class="countdown-text font-mono bg-black/30 px-1.5 py-0.5 rounded text-amber-300">05:00</span></span>
+    <span class="hidden sm:inline text-white/90">• Only <span class="spots-left">7</span> copies left at 90% OFF!</span>
+  </div>
+
+  <!-- SLIM CONVERSION HEADER (No distracting menu links) -->
+  <header class="sticky top-0 z-40 bg-bgbase/95 backdrop-blur-md border-b border-edge">
+    <div class="max-w-5xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nexora Store Logo" class="shrink-0">
+          <rect width="36" height="36" rx="9" fill="#F5B800"/>
+          <path d="M9 24.5L11.5 13L18 18L24.5 13L27 24.5H9Z" fill="#0C0C0E"/>
+          <circle cx="11.5" cy="11" r="1.8" fill="#0C0C0E"/>
+          <circle cx="18" cy="9.5" r="2" fill="#0C0C0E"/>
+          <circle cx="24.5" cy="11" r="1.8" fill="#0C0C0E"/>
+        </svg>
+        <div class="leading-none">
+          <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-white block">Nexora Store</span>
+          <span class="text-[10px] font-semibold text-ambercta tracking-wider uppercase block">Sheru Bhai Vault</span>
+        </div>
+        <span class="hidden sm:inline-block text-[11px] font-medium text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded">Verified</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span class="hidden sm:inline text-xs text-zinc-400">Instant Google Drive Access</span>
+        <button id="header-buy-btn" type="button" class="cta-primary font-bold text-xs sm:text-sm px-4 py-2 rounded-lg">
+          Get Bundle — ₹99 →
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 pt-5 space-y-6">
+
+    <!-- FOLD 1: PRODUCT BUY BOX HERO (Tight, zero wasted whitespace) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start bg-panel border border-edge rounded-xl p-4 sm:p-5">
+      <!-- Left: Bundle Image + Trust Strip -->
+      <div class="lg:col-span-7 space-y-3">
+        <div class="rounded-lg overflow-hidden border border-edge bg-black">
+          <img src="/images/hero-bundle.png" alt="5000+ Sheru Bhai Reels Bundle - Nexora Store" class="w-full h-auto object-cover" />
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] font-semibold text-zinc-300">
+          <div class="bg-bgbase border border-edge rounded-lg px-2.5 py-2 text-center">✓ 5,000+ HD Reels</div>
+          <div class="bg-bgbase border border-edge rounded-lg px-2.5 py-2 text-center">✓ 1080p No Watermark</div>
+          <div class="bg-bgbase border border-edge rounded-lg px-2.5 py-2 text-center">✓ Instant Drive Link</div>
+          <div class="bg-bgbase border border-edge rounded-lg px-2.5 py-2 text-center">✓ Commercial Rights</div>
+        </div>
+      </div>
+
+      <!-- Right: Direct Conversion Buy Box -->
+      <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2 text-xs flex-wrap">
+            <span class="font-bold text-ambercta">★ 4.9/5 (2,418 Creators)</span>
+            <span class="inline-flex items-center gap-1.5 bg-rose-500/15 border border-rose-500/35 text-rose-400 font-extrabold px-2 py-0.5 rounded">
+              <span>💣 Ends in</span>
+              <span id="top-timer" class="countdown-text font-mono text-rose-300">05:00</span>
+            </span>
+          </div>
+          <div class="bg-bgbase border border-rose-500/30 rounded-lg p-2.5 space-y-1.5">
+            <div class="flex items-center justify-between text-[11px] font-bold">
+              <span class="text-rose-400">🔥 93% Claimed — Only <span class="spots-left">7</span> Left at ₹99!</span>
+              <span class="text-emerald-400">👀 <span id="live-viewers">38</span> viewing</span>
+            </div>
+            <div class="w-full h-1.5 bg-edge rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-ambercta to-rose-500 rounded-full" style="width: 93%"></div>
+            </div>
+          </div>
+
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
+            5,000+ Sheru Bhai AI Reels Bundle
+          </h1>
+
+          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+            Ready-to-post 9:16 vertical 3D Sheru Bhai reels across Motivation, Business, Luxury Lifestyle, Attitude &amp; Comedy. Download &amp; upload in seconds.
+          </p>
+
+          <div class="flex items-baseline gap-2.5 pt-1">
+            <span class="text-3xl sm:text-4xl font-display font-extrabold text-ambercta">₹99</span>
+            <span class="text-sm text-zinc-500 line-through">₹999</span>
+            <span class="text-[11px] font-bold bg-rose-500/15 text-rose-400 border border-rose-500/25 px-2 py-0.5 rounded">90% OFF</span>
+          </div>
+        </div>
+
+        <ul class="space-y-1.5 text-xs sm:text-sm text-zinc-200 border-t border-b border-edge py-3">
+          <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 5,000+ Sorted MP4 Reels (9:16 Vertical)</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Trending Hindi Audio &amp; Dialogue Hooks</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Works on Instagram, YouTube Shorts &amp; FB</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Lifetime Google Drive Access (One-Time Pay)</li>
+        </ul>
+
+        <div class="space-y-2">
+          <button id="hero-buy-btn" type="button" class="cta-primary w-full py-3.5 px-5 rounded-lg font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg">
+            <span>Claim ₹99 Offer Before Timer Ends</span>
+            <span>→</span>
+          </button>
+          <div class="flex items-center justify-between text-[11px] text-zinc-400 px-0.5">
+            <span>UPI • GPay • PhonePe • Card</span>
+            <button id="copy-coupon-btn" type="button" class="text-ambercta font-bold hover:underline">Code: SHERU20 (20% Off)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOLD 2: SAMPLE VIDEOS (4 Google Drive HD Looping Reels — Zero Quality Drop) & CREATOR REVIEWS -->
+    <section id="samples" class="bg-panel border border-edge rounded-xl p-4 sm:p-5 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-edge pb-3">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 class="text-lg sm:text-xl font-extrabold text-white">Live HD Sample Reels (Looping)</h2>
+            <span class="text-[10px] font-extrabold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 px-2 py-0.5 rounded">ORIGINAL QUALITY • ZERO COMPRESSION</span>
+          </div>
+          <p class="text-xs text-zinc-400 mt-0.5">4 real Sheru Bhai reels playing in continuous loop directly from Drive. Tap Sound to unmute or HD ↗ for raw file.</p>
+        </div>
+        <button type="button" class="open-checkout-btn cta-primary font-bold text-xs px-4 py-2 rounded-lg shrink-0">
+          Unlock All 5,000+ Reels — ₹99 →
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Sample 1 (Google Drive HD Loop) -->
+        <div class="bg-bgbase border border-edge rounded-lg overflow-hidden flex flex-col w-full max-w-[300px] sm:max-w-none mx-auto">
+          <div class="relative w-full video-reel-frame bg-black overflow-hidden group">
+            <img src="/images/sample-1-poster.png" alt="Luxury & Attitude Reel Poster" class="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none" />
+            <video
+              id="sample-video-1"
+              class="sample-drive-video relative z-10 w-full h-full object-cover"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              poster="/images/sample-1-poster.png"
+              data-drive-id="1P8xMyR3kwxs3CGfRzOnzed6P99BmXecO">
+              <source src="https://drive.google.com/uc?export=download&amp;id=1P8xMyR3kwxs3CGfRzOnzed6P99BmXecO" type="video/mp4" />
+              <source src="https://drive.usercontent.google.com/download?id=1P8xMyR3kwxs3CGfRzOnzed6P99BmXecO&amp;export=download&amp;confirm=t" type="video/mp4" />
+            </video>
+            <iframe
+              id="sample-iframe-1"
+              class="hidden absolute inset-0 z-10 w-full h-full border-0"
+              src="about:blank"
+              data-src="https://drive.google.com/file/d/1P8xMyR3kwxs3CGfRzOnzed6P99BmXecO/preview"
+              title="Luxury & Attitude Reel"
+              allow="autoplay; fullscreen"
+              allowfullscreen></iframe>
+            <div class="absolute top-2 left-2 z-20 flex items-center gap-1.5">
+              <span class="bg-black/75 backdrop-blur text-emerald-400 border border-emerald-500/30 text-[10px] font-extrabold px-2 py-0.5 rounded">1080p HD LOOP</span>
+            </div>
+            <div class="absolute bottom-2 right-2 z-20 flex items-center gap-1.5">
+              <button type="button" data-video-idx="1" class="toggle-mute-btn bg-black/80 hover:bg-ambercta hover:text-bgbase text-white border border-white/20 text-[10px] font-bold px-2.5 py-1 rounded-md transition">
+                🔇 Sound
+              </button>
+              <a href="https://drive.google.com/file/d/1P8xMyR3kwxs3CGfRzOnzed6P99BmXecO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="bg-black/80 hover:bg-white/20 text-zinc-200 border border-white/20 text-[10px] font-bold px-2 py-1 rounded-md transition" title="Open Original Full-Quality File">
+                HD ↗
+              </a>
+            </div>
+          </div>
+          <div class="p-3 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-bold text-xs text-white">Luxury & Attitude Reel</p>
+              <span class="text-[10px] font-bold text-ambercta">Sample #1</span>
+            </div>
+            <p class="text-[11px] text-zinc-400">1080p HD original stream — viral Hindi punchline, zero watermark.</p>
+          </div>
+        </div>
+        <!-- Sample 2 (Google Drive HD Loop) -->
+        <div class="bg-bgbase border border-edge rounded-lg overflow-hidden flex flex-col w-full max-w-[300px] sm:max-w-none mx-auto">
+          <div class="relative w-full video-reel-frame bg-black overflow-hidden group">
+            <img src="/images/sample-2-poster.png" alt="3D Boss Storyline Clip Poster" class="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none" />
+            <video
+              id="sample-video-2"
+              class="sample-drive-video relative z-10 w-full h-full object-cover"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              poster="/images/sample-2-poster.png"
+              data-drive-id="1pG1FSIQKHosqJl3_LqMKVHHXd9V_3uRl">
+              <source src="https://drive.google.com/uc?export=download&amp;id=1pG1FSIQKHosqJl3_LqMKVHHXd9V_3uRl" type="video/mp4" />
+              <source src="https://drive.usercontent.google.com/download?id=1pG1FSIQKHosqJl3_LqMKVHHXd9V_3uRl&amp;export=download&amp;confirm=t" type="video/mp4" />
+            </video>
+            <iframe
+              id="sample-iframe-2"
+              class="hidden absolute inset-0 z-10 w-full h-full border-0"
+              src="about:blank"
+              data-src="https://drive.google.com/file/d/1pG1FSIQKHosqJl3_LqMKVHHXd9V_3uRl/preview"
+              title="3D Boss Storyline Clip"
+              allow="autoplay; fullscreen"
+              allowfullscreen></iframe>
+            <div class="absolute top-2 left-2 z-20 flex items-center gap-1.5">
+              <span class="bg-black/75 backdrop-blur text-emerald-400 border border-emerald-500/30 text-[10px] font-extrabold px-2 py-0.5 rounded">1080p HD LOOP</span>
+            </div>
+            <div class="absolute bottom-2 right-2 z-20 flex items-center gap-1.5">
+              <button type="button" data-video-idx="2" class="toggle-mute-btn bg-black/80 hover:bg-ambercta hover:text-bgbase text-white border border-white/20 text-[10px] font-bold px-2.5 py-1 rounded-md transition">
+                🔇 Sound
+              </button>
+              <a href="https://drive.google.com/file/d/1pG1FSIQKHosqJl3_LqMKVHHXd9V_3uRl/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="bg-black/80 hover:bg-white/20 text-zinc-200 border border-white/20 text-[10px] font-bold px-2 py-1 rounded-md transition" title="Open Original Full-Quality File">
+                HD ↗
+              </a>
+            </div>
+          </div>
+          <div class="p-3 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-bold text-xs text-white">3D Boss Storyline Clip</p>
+              <span class="text-[10px] font-bold text-ambercta">Sample #2</span>
+            </div>
+            <p class="text-[11px] text-zinc-400">Lossless 3D Sheru character loop ready for Reels & Shorts.</p>
+          </div>
+        </div>
+        <!-- Sample 3 (Google Drive HD Loop) -->
+        <div class="bg-bgbase border border-edge rounded-lg overflow-hidden flex flex-col w-full max-w-[300px] sm:max-w-none mx-auto">
+          <div class="relative w-full video-reel-frame bg-black overflow-hidden group">
+            <img src="/images/sample-3-poster.png" alt="Business & Mindset Hook Poster" class="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none" />
+            <video
+              id="sample-video-3"
+              class="sample-drive-video relative z-10 w-full h-full object-cover"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              poster="/images/sample-3-poster.png"
+              data-drive-id="1gpZY-v1AfdUm1EwaQ3mlysd4dfN2unNK">
+              <source src="https://drive.google.com/uc?export=download&amp;id=1gpZY-v1AfdUm1EwaQ3mlysd4dfN2unNK" type="video/mp4" />
+              <source src="https://drive.usercontent.google.com/download?id=1gpZY-v1AfdUm1EwaQ3mlysd4dfN2unNK&amp;export=download&amp;confirm=t" type="video/mp4" />
+            </video>
+            <iframe
+              id="sample-iframe-3"
+              class="hidden absolute inset-0 z-10 w-full h-full border-0"
+              src="about:blank"
+              data-src="https://drive.google.com/file/d/1gpZY-v1AfdUm1EwaQ3mlysd4dfN2unNK/preview"
+              title="Business & Mindset Hook"
+              allow="autoplay; fullscreen"
+              allowfullscreen></iframe>
+            <div class="absolute top-2 left-2 z-20 flex items-center gap-1.5">
+              <span class="bg-black/75 backdrop-blur text-emerald-400 border border-emerald-500/30 text-[10px] font-extrabold px-2 py-0.5 rounded">1080p HD LOOP</span>
+            </div>
+            <div class="absolute bottom-2 right-2 z-20 flex items-center gap-1.5">
+              <button type="button" data-video-idx="3" class="toggle-mute-btn bg-black/80 hover:bg-ambercta hover:text-bgbase text-white border border-white/20 text-[10px] font-bold px-2.5 py-1 rounded-md transition">
+                🔇 Sound
+              </button>
+              <a href="https://drive.google.com/file/d/1gpZY-v1AfdUm1EwaQ3mlysd4dfN2unNK/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="bg-black/80 hover:bg-white/20 text-zinc-200 border border-white/20 text-[10px] font-bold px-2 py-1 rounded-md transition" title="Open Original Full-Quality File">
+                HD ↗
+              </a>
+            </div>
+          </div>
+          <div class="p-3 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-bold text-xs text-white">Business & Mindset Hook</p>
+              <span class="text-[10px] font-bold text-ambercta">Sample #3</span>
+            </div>
+            <p class="text-[11px] text-zinc-400">Original crisp HD motivation reel built for high retention.</p>
+          </div>
+        </div>
+        <!-- Sample 4 (Google Drive HD Loop) -->
+        <div class="bg-bgbase border border-edge rounded-lg overflow-hidden flex flex-col w-full max-w-[300px] sm:max-w-none mx-auto">
+          <div class="relative w-full video-reel-frame bg-black overflow-hidden group">
+            <img src="/images/hero-bundle.png" alt="Trending Comedy Scene Poster" class="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none" />
+            <video
+              id="sample-video-4"
+              class="sample-drive-video relative z-10 w-full h-full object-cover"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              poster="/images/hero-bundle.png"
+              data-drive-id="1gHKrCxl00sFCyT3BRzcUnc--gtSOOByz">
+              <source src="https://drive.google.com/uc?export=download&amp;id=1gHKrCxl00sFCyT3BRzcUnc--gtSOOByz" type="video/mp4" />
+              <source src="https://drive.usercontent.google.com/download?id=1gHKrCxl00sFCyT3BRzcUnc--gtSOOByz&amp;export=download&amp;confirm=t" type="video/mp4" />
+            </video>
+            <iframe
+              id="sample-iframe-4"
+              class="hidden absolute inset-0 z-10 w-full h-full border-0"
+              src="about:blank"
+              data-src="https://drive.google.com/file/d/1gHKrCxl00sFCyT3BRzcUnc--gtSOOByz/preview"
+              title="Trending Comedy Scene"
+              allow="autoplay; fullscreen"
+              allowfullscreen></iframe>
+            <div class="absolute top-2 left-2 z-20 flex items-center gap-1.5">
+              <span class="bg-black/75 backdrop-blur text-emerald-400 border border-emerald-500/30 text-[10px] font-extrabold px-2 py-0.5 rounded">1080p HD LOOP</span>
+            </div>
+            <div class="absolute bottom-2 right-2 z-20 flex items-center gap-1.5">
+              <button type="button" data-video-idx="4" class="toggle-mute-btn bg-black/80 hover:bg-ambercta hover:text-bgbase text-white border border-white/20 text-[10px] font-bold px-2.5 py-1 rounded-md transition">
+                🔇 Sound
+              </button>
+              <a href="https://drive.google.com/file/d/1gHKrCxl00sFCyT3BRzcUnc--gtSOOByz/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="bg-black/80 hover:bg-white/20 text-zinc-200 border border-white/20 text-[10px] font-bold px-2 py-1 rounded-md transition" title="Open Original Full-Quality File">
+                HD ↗
+              </a>
+            </div>
+          </div>
+          <div class="p-3 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-bold text-xs text-white">Trending Comedy Scene</p>
+              <span class="text-[10px] font-bold text-ambercta">Sample #4</span>
+            </div>
+            <p class="text-[11px] text-zinc-400">Full-quality 9:16 entertainment reel with crisp sound effects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CREATOR REVIEWS WITH PHOTOS (Replaced YouTube links block) -->
+      <div class="border-t border-edge pt-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm sm:text-base font-extrabold text-white">Verified Creator Reviews</h3>
+          <span class="text-xs font-bold text-ambercta">★ 4.9 / 5 Average Rating</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="bg-bgbase border border-edge rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center gap-2.5">
+              <img src="/images/reviewer-rohan.png" alt="Rohan Verma" class="w-10 h-10 rounded-full object-cover border border-ambercta/40" />
+              <div>
+                <p class="font-bold text-xs text-white">Rohan Verma</p>
+                <p class="text-[10px] text-ambercta">★★★★★ • Verified Buyer</p>
+              </div>
+            </div>
+            <p class="text-xs text-zinc-300 leading-relaxed">"Bhai ₹99 me 5,000+ clean 1080p Sheru Bhai reels mil gayi! Mere naye Instagram page par 3rd reel hi 1.2M views chali gayi."</p>
+          </div>
+
+          <div class="bg-bgbase border border-edge rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center gap-2.5">
+              <img src="/images/reviewer-ananya.png" alt="Ananya Sharma" class="w-10 h-10 rounded-full object-cover border border-ambercta/40" />
+              <div>
+                <p class="font-bold text-xs text-white">Ananya Sharma</p>
+                <p class="text-[10px] text-ambercta">★★★★★ • Resell License</p>
+              </div>
+            </div>
+            <p class="text-xs text-zinc-300 leading-relaxed">"Maine ₹299 wala Resell License liya tha. Quality ekdum sharp hai aur koi watermark nahi—clients ko sell karke pehle week me hi profit nikal gaya."</p>
+          </div>
+
+          <div class="bg-bgbase border border-edge rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center gap-2.5">
+              <img src="/images/reviewer-kabir.png" alt="Kabir Patel" class="w-10 h-10 rounded-full object-cover border border-ambercta/40" />
+              <div>
+                <p class="font-bold text-xs text-white">Kabir Patel</p>
+                <p class="text-[10px] text-ambercta">★★★★★ • Shorts Creator</p>
+              </div>
+            </div>
+            <p class="text-xs text-zinc-300 leading-relaxed">"Payment ke turant baad Google Drive link mil gaya. Phone se directly download karke YouTube Shorts pe daily upload kar raha hoon."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOLD 3: REAL VIRAL PROOF GALLERY (Click any image to zoom) -->
+    <section id="proof" class="bg-panel border border-edge rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-edge pb-3">
+        <div>
+          <h2 class="text-lg sm:text-xl font-extrabold text-white">Real Creator Proof &amp; Analytics</h2>
+          <p class="text-xs text-zinc-400">Tap any proof screenshot to inspect full-size results.</p>
+        </div>
+        <span class="text-xs font-bold text-emerald-400">Verified Page Growth &amp; Monetization</span>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <button type="button" class="proof-zoom text-left bg-bgbase border border-edge rounded-lg p-2.5 space-y-2 hover:border-ambercta/60 transition" data-img="/images/proof-1-244k.jpg" data-caption="244K Followers • 1.3M to 4.8M Views per Reel">
+          <img src="/images/proof-1-244k.jpg" alt="Proof 1: 244K Followers" class="w-full h-52 object-cover object-top rounded" />
+          <div>
+            <p class="font-bold text-xs text-white">244K Followers</p>
+            <p class="text-[11px] text-zinc-400">4.8M+ Views per Reel</p>
+          </div>
+        </button>
+
+        <button type="button" class="proof-zoom text-left bg-bgbase border border-edge rounded-lg p-2.5 space-y-2 hover:border-ambercta/60 transition" data-img="/images/proof-2-61m.jpg" data-caption="147K Followers • 61.9M & 25.4M Views">
+          <img src="/images/proof-2-61m.jpg" alt="Proof 2: 61.9M Views" class="w-full h-52 object-cover object-top rounded" />
+          <div>
+            <p class="font-bold text-xs text-white">147K Followers</p>
+            <p class="text-[11px] text-zinc-400">61.9M Top Reel Views</p>
+          </div>
+        </button>
+
+        <button type="button" class="proof-zoom text-left bg-bgbase border border-edge rounded-lg p-2.5 space-y-2 hover:border-ambercta/60 transition" data-img="/images/proof-3-140k.jpg" data-caption="140K Followers in just 21 Posts • 12.4M Views">
+          <img src="/images/proof-3-140k.jpg" alt="Proof 3: 140K Followers" class="w-full h-52 object-cover object-top rounded" />
+          <div>
+            <p class="font-bold text-xs text-white">140K in 21 Posts</p>
+            <p class="text-[11px] text-zinc-400">12.4M Views on Luxury Clip</p>
+          </div>
+        </button>
+
+        <button type="button" class="proof-zoom text-left bg-bgbase border border-edge rounded-lg p-2.5 space-y-2 hover:border-ambercta/60 transition" data-img="/images/proof-4-revenue.jpg" data-caption="YouTube Studio: 948.9K Views & $6,372.48 in 28 Days">
+          <img src="/images/proof-4-revenue.jpg" alt="Proof 4: $6,372.48 Revenue" class="w-full h-52 object-contain bg-black rounded" />
+          <div>
+            <p class="font-bold text-xs text-ambercta">$6,372.48 / 28 Days</p>
+            <p class="text-[11px] text-zinc-400">948.9K Views • +3.4K Subs</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- FOLD 4: FAQ & FINAL CONVERSION CTA -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+      <div class="lg:col-span-7 bg-panel border border-edge rounded-xl p-4 sm:p-5 space-y-3">
+        <h2 class="text-lg font-extrabold text-white">Quick Questions (FAQ)</h2>
+        <div id="faq-list" class="space-y-2"></div>
+      </div>
+
+      <div class="lg:col-span-5 bg-panel border border-ambercta/40 rounded-xl p-5 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-rose-400">⚠️ Offer Ends in <span class="countdown-text font-mono">05:00</span> • Only <span class="spots-left">7</span> Left</span>
+          <h2 class="text-2xl font-extrabold text-white">Lock ₹99 Before Price Jumps to ₹999!</h2>
+          <p class="text-xs sm:text-sm text-zinc-400">Get instant Google Drive access to all 5,000+ Sheru Bhai HD reels. License Key activated directly on checkout.</p>
+        </div>
+        <div class="space-y-2">
+          <button type="button" class="open-checkout-btn cta-primary w-full py-3.5 px-5 rounded-lg font-extrabold text-sm sm:text-base flex items-center justify-center gap-2">
+            <span>Unlock Bundle &amp; License Key — ₹99</span>
+            <span>→</span>
+          </button>
+          <p class="text-center text-[11px] text-zinc-400">100% Instant Digital Delivery • Safe UPI Checkout</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-5xl mx-auto px-4 py-6 mt-4 border-t border-edge flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500">
+    <span>Nexora Store • 5,000+ Sheru Bhai Reels Bundle</span>
+    <span>© 2026 Nexora Store. Instant Digital Delivery.</span>
+  </footer>
+
+  <!-- STICKY PURCHASE BAR WITH 5-MINUTE TIMING BOMB (Mobile & Desktop) -->
+  <div id="sticky-buy-bar" class="fixed bottom-0 left-0 right-0 z-40 bg-panel/95 backdrop-blur-md border-t border-rose-500/40 px-3 sm:px-6 py-2.5 shadow-2xl">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
+      <div class="flex items-center gap-2.5 sm:gap-4 min-w-0">
+        <div class="shrink-0">
+          <div class="flex items-baseline gap-1.5">
+            <span id="sticky-price" class="text-lg sm:text-xl font-display font-extrabold text-ambercta">₹99</span>
+            <span class="text-[11px] sm:text-xs text-zinc-500 line-through">₹999</span>
+          </div>
+          <p class="text-[10px] text-zinc-400 hidden sm:block">5,000+ Sheru Bhai Reels</p>
+        </div>
+        <!-- 5-Minute Timing Bomb -->
+        <div id="timing-bomb-box" class="bomb-pulse flex items-center gap-1.5 sm:gap-2 bg-rose-500/15 border border-rose-500/45 rounded-lg px-2.5 py-1.5">
+          <span class="text-sm sm:text-base leading-none" aria-hidden="true">💣</span>
+          <div class="leading-tight">
+            <p id="bomb-label" class="text-[9px] sm:text-[10px] font-extrabold uppercase tracking-wider text-rose-400">Offer Ends In 5 Min</p>
+            <p id="bomb-timer" class="countdown-text font-mono font-extrabold text-xs sm:text-sm text-white">05:00</p>
+          </div>
+        </div>
+      </div>
+
+      <button id="sticky-cta-btn" type="button" class="open-checkout-btn cta-primary font-extrabold text-xs sm:text-sm px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg shrink-0 shadow-lg">
+        Grab Offer Now →
+      </button>
+    </div>
+  </div>
+
+  <!-- PROOF IMAGE LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-panel border border-edge rounded-xl max-w-md w-full overflow-hidden">
+      <div class="flex items-center justify-between px-4 py-2.5 border-b border-edge">
+        <p id="lightbox-caption" class="text-xs font-bold text-white"></p>
+        <button id="lightbox-close" type="button" class="text-zinc-400 hover:text-white font-bold text-sm px-2 py-1">✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="Proof Preview" class="w-full max-h-[75vh] object-contain bg-black" />
+    </div>
+  </div>
+
+  <!-- INSTANT CHECKOUT MODAL (With Optional Order Bump) -->
+  <div id="checkout-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-panel border border-edge rounded-t-xl sm:rounded-xl max-w-md w-full max-h-[90vh] overflow-y-auto p-5 space-y-4">
+      <div class="flex items-center justify-between border-b border-edge pb-3">
+        <div>
+          <h3 class="font-display font-extrabold text-lg text-white">Instant Digital Checkout</h3>
+          <p class="text-[11px] text-zinc-400">5,000+ Sheru Bhai Reels Bundle</p>
+        </div>
+        <button id="checkout-close" type="button" class="w-8 h-8 rounded-lg bg-bgbase border border-edge text-zinc-300 hover:text-white">✕</button>
+      </div>
+
+      <div id="checkout-form-view" class="space-y-3.5">
+        <!-- Checkout FOMO Spot Reservation -->
+        <div class="bg-rose-500/15 border border-rose-500/35 rounded-lg px-3 py-2 flex items-center justify-between text-[11px] font-bold">
+          <span class="text-rose-300">💣 Flash Price Reserved For:</span>
+          <span class="countdown-text font-mono text-white bg-rose-600/80 px-2 py-0.5 rounded">05:00</span>
+        </div>
+
+        <!-- HIGHLIGHTED LICENSE KEY SALE SECTION (Checkout-Only) -->
+        <div class="bg-gradient-to-b from-ambercta/15 to-bgbase border-2 border-ambercta/60 rounded-xl p-3.5 space-y-2.5 shadow-lg">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <span class="text-sm">🔑</span>
+              <span class="font-display font-extrabold text-xs sm:text-sm text-ambercta uppercase tracking-wide">Official License Key Sale</span>
+            </div>
+            <span class="bg-ambercta text-bgbase text-[10px] font-extrabold px-2 py-0.5 rounded">CHECKOUT EXCLUSIVE</span>
+          </div>
+          <p class="text-[11px] text-zinc-300">Select your License Key below — your unique activation key is generated &amp; unlocked immediately on checkout:</p>
+
+          <div class="space-y-2">
+            <label class="flex items-start gap-2.5 bg-bgbase border border-edge rounded-lg p-2.5 cursor-pointer hover:border-ambercta/50 transition">
+              <input type="radio" name="license-tier" value="personal" checked class="mt-0.5 accent-amber-400 w-4 h-4" />
+              <div class="flex-1 text-xs">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-white">Personal Creator License Key</span>
+                  <span class="font-extrabold text-ambercta">₹99</span>
+                </div>
+                <p class="text-[11px] text-zinc-400">1-Person Commercial Use (IG Reels, YT Shorts, FB) + Lifetime Drive Link.</p>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-2.5 bg-ambercta/10 border-2 border-ambercta rounded-lg p-2.5 cursor-pointer">
+              <input id="order-bump-chk" type="radio" name="license-tier" value="resell" class="mt-0.5 accent-amber-400 w-4 h-4" />
+              <div class="flex-1 text-xs">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-extrabold text-ambercta">Master Resell License Key 🔥</span>
+                  <span class="font-extrabold text-white bg-emerald-600 px-2 py-0.5 rounded text-[11px]">₹299</span>
+                </div>
+                <p class="text-[11px] text-zinc-200 mt-0.5">Resell this entire 5,000+ Reels Bundle ahead &amp; keep 100% profit + Official Reseller Key Certificate.</p>
+              </div>
+            </label>
+          </div>
+
+          <div class="bg-black/50 border border-dashed border-ambercta/40 rounded-lg px-3 py-2 flex items-center justify-between text-[11px]">
+            <span class="text-zinc-400">Key Status:</span>
+            <span id="checkout-key-preview" class="font-mono font-bold text-emerald-400">NX-SHERU-PERS-•••• (Ready)</span>
+          </div>
+        </div>
+
+        <!-- Base Item Summary -->
+        <div class="bg-bgbase border border-edge rounded-lg p-3 flex items-center justify-between">
+          <div>
+            <p class="font-bold text-sm text-white">5,000+ Sheru Bhai Reels Bundle</p>
+            <p id="license-desc" class="text-[11px] text-zinc-400">Personal Creator License Key (1-Person Use)</p>
+          </div>
+          <span id="base-price-label" class="font-bold text-sm text-ambercta">₹99</span>
+        </div>
+
+        <!-- Promo Code -->
+        <div class="flex gap-2">
+          <input id="promo-input" type="text" placeholder="Coupon (try SHERU20)" class="flex-1 px-3 py-2 rounded-lg bg-bgbase border border-edge text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-ambercta" />
+          <button id="promo-apply-btn" type="button" class="px-4 py-2 rounded-lg bg-edge hover:bg-zinc-700 text-xs font-bold text-white">Apply</button>
+        </div>
+        <p id="promo-msg" class="text-[11px] font-semibold hidden"></p>
+
+        <!-- Summary -->
+        <div class="bg-bgbase border border-edge rounded-lg p-3 space-y-1 text-xs">
+          <div class="flex justify-between text-zinc-400">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">₹99</span>
+          </div>
+          <div id="discount-row" class="hidden flex justify-between text-emerald-400 font-semibold">
+            <span>Discount (SHERU20 - 20%)</span>
+            <span id="cart-discount">-₹20</span>
+          </div>
+          <div class="flex justify-between font-extrabold text-base text-ambercta pt-1.5 border-t border-edge">
+            <span>Total</span>
+            <span id="cart-total">₹99</span>
+          </div>
+        </div>
+
+        <form id="order-form" class="space-y-3" novalidate>
+          <input id="buyer-name" type="text" required placeholder="Your Full Name" class="w-full px-3.5 py-2.5 rounded-lg bg-bgbase border border-edge text-xs sm:text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-ambercta" />
+          <input id="buyer-email" type="email" required placeholder="Email Address (for License Key &amp; Receipt)" class="w-full px-3.5 py-2.5 rounded-lg bg-bgbase border border-edge text-xs sm:text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-ambercta" />
+          <input id="buyer-phone" type="tel" required inputmode="numeric" maxlength="10" placeholder="10-Digit WhatsApp / Mobile Number" class="w-full px-3.5 py-2.5 rounded-lg bg-bgbase border border-edge text-xs sm:text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-ambercta" />
+
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" class="pay-method-btn py-2 rounded-lg border-2 border-ambercta bg-ambercta/10 text-xs font-bold text-ambercta" data-method="UPI / GPay">UPI / GPay</button>
+            <button type="button" class="pay-method-btn py-2 rounded-lg border border-edge text-xs font-bold text-zinc-300" data-method="PhonePe">PhonePe</button>
+            <button type="button" class="pay-method-btn py-2 rounded-lg border border-edge text-xs font-bold text-zinc-300" data-method="Card">Card</button>
+          </div>
+
+          <p id="checkout-error" class="hidden text-xs font-semibold text-rose-400 bg-rose-500/10 border border-rose-500/30 rounded-lg px-3 py-2"></p>
+
+          <button id="pay-submit-btn" type="submit" class="cta-primary w-full py-3 rounded-lg font-extrabold text-sm disabled:opacity-60 disabled:cursor-not-allowed">
+            Pay &amp; Unlock Instant Access →
+          </button>
+        </form>
+      </div>
+
+      <div id="checkout-upi-view" class="hidden text-center py-3 space-y-3">
+        <div class="w-12 h-12 rounded-full bg-ambercta/20 text-ambercta mx-auto flex items-center justify-center font-bold text-xl">₹</div>
+        <h4 class="text-lg font-extrabold text-white">Complete UPI Payment</h4>
+        <p id="upi-amount-label" class="text-xs text-zinc-300"></p>
+        <a id="upi-intent-link" href="#" class="cta-primary w-full py-3 rounded-lg font-extrabold text-sm flex items-center justify-center gap-2">
+          Open UPI App (GPay / PhonePe / Paytm) →
+        </a>
+        <button id="upi-check-btn" type="button" class="w-full py-2.5 rounded-lg bg-edge text-white font-bold text-xs hover:bg-zinc-700">
+          I've Paid — Verify Now
+        </button>
+        <p id="upi-status-text" class="text-[11px] text-zinc-400">Waiting for payment confirmation...</p>
+      </div>
+
+      <div id="checkout-success-view" class="hidden text-center py-3 space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 mx-auto flex items-center justify-center font-bold text-xl">✓</div>
+        <h4 class="text-lg font-extrabold text-white">Payment Verified &amp; Unlocked!</h4>
+        <p id="success-summary" class="text-xs text-zinc-300"></p>
+        <div class="bg-bgbase border-2 border-ambercta/60 rounded-xl p-3 space-y-2">
+          <p class="text-[10px] font-extrabold uppercase tracking-wider text-ambercta">Your Official License Key</p>
+          <p id="issued-license-key" class="font-mono font-extrabold text-sm text-emerald-400 tracking-wider select-all"></p>
+          <button id="copy-license-btn" type="button" class="px-3 py-1.5 rounded-lg bg-ambercta text-bgbase font-extrabold text-[11px] hover:bg-amber-300">
+            Copy License Key
+          </button>
+        </div>
+        <a id="drive-download-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden cta-primary w-full py-3 rounded-lg font-extrabold text-sm flex items-center justify-center gap-2">
+          Open 5,000+ Reels Google Drive Folder ↗
+        </a>
+        <p id="delivery-note" class="text-[11px] text-zinc-400 bg-bgbase border border-edge rounded-lg p-3">
+          Your License Key and Google Drive link have been unlocked after payment verification.
+        </p>
+        <button id="success-done-btn" type="button" class="w-full py-2.5 rounded-lg bg-edge text-white font-bold text-xs hover:bg-zinc-700">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed top-16 right-4 z-50 bg-panel border border-ambercta/40 text-white px-4 py-2.5 rounded-lg shadow-xl text-xs font-bold">
+    <span id="toast-text"></span>
+  </div>
+
+  <script>
+    const FAQS = [
+      {
+        q: 'Kya isme sach me 5,000+ Sheru Bhai reels milengi?',
+        a: 'Haan, Nexora Store ke is bundle me 5,000+ ready-to-post 1080p HD Sheru Bhai reels milti hain Motivation, Business, Lifestyle, Attitude aur Comedy categories me.'
+      },
+      {
+        q: 'Kya ye videos watermark-free aur monetization safe hain?',
+        a: 'Bilkul! Saare reels bina kisi watermark ke aate hain. Aap apna handle ya edit add karke Instagram Reels, YouTube Shorts aur Facebook par monetize kar sakte hain.'
+      },
+      {
+        q: 'License Key kahan aur kaise milegi?',
+        a: 'Aap directly Checkout Page par apni Personal (₹99) ya Master Resell (₹299) License Key select karke instant activate kar sakte hain.'
+      },
+      {
+        q: 'Payment ke baad download link kab aur kaise milega?',
+        a: 'Payment complete hote hi turant Google Drive download link aur License Key mil jaati hai aur aapke Email/WhatsApp par bhi bhej di jaata hai.'
+      }
+    ];
+
+    const state = {
+      bump: false,
+      promoApplied: false,
+      paymentMethod: 'UPI / GPay',
+      bombSeconds: 300, // 5-minute timing bomb
+      offerExpired: false
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function renderFaq() {
+      const container = document.getElementById('faq-list');
+      container.innerHTML = FAQS.map((item, idx) => `
+        <div class="border border-edge rounded-lg overflow-hidden bg-bgbase">
+          <button type="button" data-faq="${idx}" class="faq-toggle w-full px-4 py-3 text-left flex items-center justify-between gap-3 font-bold text-xs sm:text-sm text-white hover:bg-white/5">
+            <span>${item.q}</span>
+            <span class="text-ambercta font-bold">${idx === 0 ? '−' : '+'}</span>
+          </button>
+          <div id="faq-ans-${idx}" class="${idx === 0 ? '' : 'hidden'} px-4 pb-3 text-xs text-zinc-400 leading-relaxed border-t border-edge pt-2.5">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateTotals() {
+      const subtotal = state.bump ? 299 : 99;
+      const discount = state.promoApplied ? Math.round(subtotal * 0.2) : 0;
+      const total = Math.max(0, subtotal - discount);
+
+      document.getElementById('base-price-label').textContent = `₹${subtotal}`;
+      document.getElementById('license-desc').textContent = state.bump
+        ? 'Master Resell License Key (Sell Ahead + 100% Profit)'
+        : 'Personal Creator License Key (1-Person Use)';
+      document.getElementById('checkout-key-preview').textContent = state.bump
+        ? 'NX-SHERU-RESELL-•••• (Ready)'
+        : 'NX-SHERU-PERS-•••• (Ready)';
+      document.getElementById('cart-subtotal').textContent = `₹${subtotal}`;
+      document.getElementById('cart-discount').textContent = `-₹${discount}`;
+      document.getElementById('cart-total').textContent = `₹${total}`;
+      document.getElementById('discount-row').classList.toggle('hidden', !state.promoApplied);
+    }
+
+    function openCheckout() {
+      const errEl = document.getElementById('checkout-error');
+      if (errEl) {
+        errEl.textContent = '';
+        errEl.classList.add('hidden');
+      }
+      if (window._upiPollTimer) clearInterval(window._upiPollTimer);
+      document.getElementById('checkout-form-view').classList.remove('hidden');
+      document.getElementById('checkout-upi-view').classList.add('hidden');
+      document.getElementById('checkout-success-view').classList.add('hidden');
+      document.getElementById('checkout-modal').classList.remove('hidden');
+      updateTotals();
+    }
+
+    function showCheckoutError(message) {
+      const errEl = document.getElementById('checkout-error');
+      errEl.textContent = message;
+      errEl.classList.remove('hidden');
+    }
+
+    function showVerifiedSuccess({ licenseKey, driveUrl, summary }) {
+      if (window._upiPollTimer) clearInterval(window._upiPollTimer);
+      document.getElementById('issued-license-key').textContent = licenseKey;
+      document.getElementById('success-summary').textContent = summary;
+      const dlBtn = document.getElementById('drive-download-btn');
+      if (driveUrl) {
+        dlBtn.href = driveUrl;
+        dlBtn.classList.remove('hidden');
+      } else {
+        dlBtn.classList.add('hidden');
+      }
+      document.getElementById('checkout-form-view').classList.add('hidden');
+      document.getElementById('checkout-upi-view').classList.add('hidden');
+      document.getElementById('checkout-success-view').classList.remove('hidden');
+      document.getElementById('checkout-modal').classList.remove('hidden');
+
+      if (typeof confetti === 'function') {
+        confetti({ particleCount: 70, spread: 60, origin: { y: 0.6 } });
+      }
+    }
+
+    async function verifyOrderOnce(orderId, tier) {
+      const res = await fetch(`/api/verify-order?order_id=${encodeURIComponent(orderId)}&tier=${encodeURIComponent(tier || 'personal')}`);
+      const data = await res.json();
+      if (res.ok && data.paid) {
+        showVerifiedSuccess({
+          licenseKey: data.licenseKey,
+          driveUrl: data.driveUrl,
+          summary: `Payment verified for Order ${data.orderId} (${data.amountLabel}).`
+        });
+        return true;
+      }
+      return data;
+    }
+
+    function startUpiIntentFlow({ orderId, tier, amount, upiIntent }) {
+      document.getElementById('checkout-form-view').classList.add('hidden');
+      document.getElementById('checkout-upi-view').classList.remove('hidden');
+      document.getElementById('upi-amount-label').textContent = `Pay ₹${amount} for Order ${orderId}`;
+      document.getElementById('upi-intent-link').href = upiIntent;
+      document.getElementById('upi-status-text').textContent = 'Waiting for payment confirmation...';
+
+      const checkBtn = document.getElementById('upi-check-btn');
+      checkBtn.onclick = async () => {
+        document.getElementById('upi-status-text').textContent = 'Checking payment status...';
+        try {
+          const result = await verifyOrderOnce(orderId, tier);
+          if (result !== true) {
+            document.getElementById('upi-status-text').textContent = result.message || 'Still pending. Complete UPI payment and tap verify.';
+          }
+        } catch (_) {
+          document.getElementById('upi-status-text').textContent = 'Unable to verify right now. Please try again.';
+        }
+      };
+
+      if (window._upiPollTimer) clearInterval(window._upiPollTimer);
+      window._upiPollTimer = setInterval(async () => {
+        try {
+          await verifyOrderOnce(orderId, tier);
+        } catch (_) {}
+      }, 4000);
+    }
+
+    async function checkReturnedPayment() {
+      const params = new URLSearchParams(window.location.search);
+      const orderId = params.get('order_id') || params.get('client_txn_id') || params.get('txnid');
+      const tier = params.get('tier') || 'personal';
+      if (!orderId) return;
+
+      try {
+        const result = await verifyOrderOnce(orderId, tier);
+        if (result !== true) {
+          openCheckout();
+          showCheckoutError(result.message || 'Payment verification pending or failed. Please try again or contact support.');
+        }
+      } catch (_) {
+        openCheckout();
+        showCheckoutError('Could not verify payment status right now. Please refresh in a few seconds.');
+      }
+    }
+
+    function formatMMSS(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function startTimingBomb() {
+      const updateTimers = () => {
+        const text = state.bombSeconds > 0 ? formatMMSS(state.bombSeconds) : '00:00';
+        document.querySelectorAll('.countdown-text').forEach(el => {
+          el.textContent = text;
+        });
+
+        const bombBox = document.getElementById('timing-bomb-box');
+        const bombLabel = document.getElementById('bomb-label');
+        const stickyBtn = document.getElementById('sticky-cta-btn');
+
+        if (state.bombSeconds <= 60 && state.bombSeconds > 0) {
+          if (bombLabel) bombLabel.textContent = 'HURRY! ENDING NOW';
+          if (bombBox) bombBox.classList.add('bg-rose-600/30', 'border-rose-400');
+        }
+
+        if (state.bombSeconds <= 0 && !state.offerExpired) {
+          state.offerExpired = true;
+          if (bombLabel) bombLabel.textContent = 'FINAL CHANCE';
+          if (stickyBtn) stickyBtn.textContent = 'Claim Last Chance ₹99 →';
+        }
+      };
+
+      updateTimers();
+      setInterval(() => {
+        if (state.bombSeconds > 0) {
+          state.bombSeconds -= 1;
+          updateTimers();
+        }
+      }, 1000);
+    }
+
+    function initFomoTicker() {
+      const buyers = [
+        'Rohan (Delhi) just unlocked Master Resell License Key',
+        'Priya (Mumbai) just grabbed 5,000+ Reels Bundle at ₹99',
+        'Aman (Jaipur) just activated Personal License Key',
+        'Vikram (Bengaluru) just claimed the 5-Min Flash Offer'
+      ];
+      let idx = 0;
+      setInterval(() => {
+        idx = (idx + 1) % buyers.length;
+        const viewersEl = document.getElementById('live-viewers');
+        if (viewersEl) {
+          const base = 34 + Math.floor(Math.random() * 11);
+          viewersEl.textContent = String(base);
+        }
+        const modalHidden = document.getElementById('checkout-modal').classList.contains('hidden');
+        if (modalHidden) {
+          showToast(`🔥 ${buyers[idx]}`);
+        }
+      }, 14000);
+    }
+
+    function initDriveVideos() {
+      document.querySelectorAll('.sample-drive-video').forEach((vid, i) => {
+        const idx = i + 1;
+        const iframe = document.getElementById(`sample-iframe-${idx}`);
+        let switched = false;
+
+        const switchToIframeFallback = () => {
+          if (switched || !iframe) return;
+          switched = true;
+          iframe.src = iframe.dataset.src;
+          iframe.classList.remove('hidden');
+          vid.classList.add('hidden');
+        };
+
+        vid.addEventListener('error', switchToIframeFallback);
+        const sources = vid.querySelectorAll('source');
+        sources.forEach(srcEl => {
+          srcEl.addEventListener('error', () => {
+            if (vid.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+              switchToIframeFallback();
+            }
+          });
+        });
+
+        // Ensure seamless loop even if browser hesitates at video end
+        vid.addEventListener('ended', () => {
+          vid.currentTime = 0;
+          vid.play().catch(() => {});
+        });
+
+        // If video hasn't loaded metadata after 4.5s (e.g. Drive virus-scan/CORS on large file), switch to crisp Drive HD preview iframe
+        setTimeout(() => {
+          if (vid.readyState === 0 && !switched) {
+            switchToIframeFallback();
+          }
+        }, 4500);
+      });
+
+      document.querySelectorAll('.toggle-mute-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = btn.dataset.videoIdx;
+          const vid = document.getElementById(`sample-video-${idx}`);
+          if (!vid || vid.classList.contains('hidden')) {
+            showToast('Use player volume control or tap HD ↗ for full audio.');
+            return;
+          }
+          vid.muted = !vid.muted;
+          if (!vid.muted) {
+            vid.play().catch(() => {});
+            btn.textContent = '🔊 Mute';
+          } else {
+            btn.textContent = '🔇 Sound';
+          }
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFaq();
+      updateTotals();
+      startTimingBomb();
+      initDriveVideos();
+      initFomoTicker();
+
+      document.getElementById('header-buy-btn').addEventListener('click', openCheckout);
+      document.getElementById('hero-buy-btn').addEventListener('click', openCheckout);
+      document.querySelectorAll('.open-checkout-btn').forEach(btn => {
+        btn.addEventListener('click', openCheckout);
+      });
+
+      document.getElementById('checkout-close').addEventListener('click', () => {
+        document.getElementById('checkout-modal').classList.add('hidden');
+      });
+      document.getElementById('checkout-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'checkout-modal') {
+          document.getElementById('checkout-modal').classList.add('hidden');
+        }
+      });
+      document.getElementById('success-done-btn').addEventListener('click', () => {
+        document.getElementById('checkout-modal').classList.add('hidden');
+      });
+
+      document.querySelectorAll('input[name="license-tier"]').forEach(radio => {
+        radio.addEventListener('change', (e) => {
+          state.bump = e.target.value === 'resell';
+          updateTotals();
+        });
+      });
+
+      document.body.addEventListener('click', (e) => {
+        const faqBtn = e.target.closest('.faq-toggle');
+        if (faqBtn) {
+          const idx = faqBtn.dataset.faq;
+          const ans = document.getElementById(`faq-ans-${idx}`);
+          ans.classList.toggle('hidden');
+          faqBtn.lastElementChild.textContent = ans.classList.contains('hidden') ? '+' : '−';
+          return;
+        }
+        const zoomBtn = e.target.closest('.proof-zoom');
+        if (zoomBtn) {
+          document.getElementById('lightbox-img').src = zoomBtn.dataset.img;
+          document.getElementById('lightbox-caption').textContent = zoomBtn.dataset.caption;
+          document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+      });
+
+      document.getElementById('lightbox-close').addEventListener('click', () => {
+        document.getElementById('lightbox-modal').classList.add('hidden');
+      });
+      document.getElementById('lightbox-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'lightbox-modal') {
+          document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.getElementById('checkout-modal').classList.add('hidden');
+          document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+      });
+
+      document.getElementById('copy-coupon-btn').addEventListener('click', () => {
+        const code = 'SHERU20';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).catch(() => {});
+        }
+        document.getElementById('promo-input').value = code;
+        state.promoApplied = true;
+        const msg = document.getElementById('promo-msg');
+        msg.classList.remove('hidden');
+        msg.textContent = '✓ SHERU20 applied (20% off)';
+        msg.className = 'text-[11px] font-semibold text-emerald-400';
+        updateTotals();
+        showToast('Coupon SHERU20 copied & applied (20% off)!');
+      });
+
+      document.getElementById('promo-apply-btn').addEventListener('click', () => {
+        const val = document.getElementById('promo-input').value.trim().toUpperCase();
+        const msg = document.getElementById('promo-msg');
+        msg.classList.remove('hidden');
+        if (val === 'SHERU20') {
+          state.promoApplied = true;
+          msg.textContent = '✓ SHERU20 applied (20% off)';
+          msg.className = 'text-[11px] font-semibold text-emerald-400';
+        } else {
+          state.promoApplied = false;
+          msg.textContent = 'Invalid code. Try SHERU20.';
+          msg.className = 'text-[11px] font-semibold text-rose-400';
+        }
+        updateTotals();
+      });
+
+      document.querySelectorAll('.pay-method-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.paymentMethod = btn.dataset.method;
+          document.querySelectorAll('.pay-method-btn').forEach(b => {
+            b.className = 'pay-method-btn py-2 rounded-lg border border-edge text-xs font-bold text-zinc-300';
+          });
+          btn.className = 'pay-method-btn py-2 rounded-lg border-2 border-ambercta bg-ambercta/10 text-xs font-bold text-ambercta';
+        });
+      });
+
+      document.getElementById('order-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const errEl = document.getElementById('checkout-error');
+        errEl.classList.add('hidden');
+
+        const name = document.getElementById('buyer-name').value.trim();
+        const email = document.getElementById('buyer-email').value.trim();
+        const phone = document.getElementById('buyer-phone').value.replace(/\D/g, '');
+
+        if (name.length < 2) {
+          showCheckoutError('Please enter your full name.');
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showCheckoutError('Please enter a valid email address.');
+          return;
+        }
+        if (!/^[6-9]\d{9}$/.test(phone)) {
+          showCheckoutError('Please enter a valid 10-digit Indian mobile / WhatsApp number.');
+          return;
+        }
+
+        const submitBtn = document.getElementById('pay-submit-btn');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Creating Secure Payment Order...';
+
+        try {
+          const res = await fetch('/api/create-order', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              name,
+              email,
+              phone,
+              tier: state.bump ? 'resell' : 'personal',
+              promoCode: state.promoApplied ? 'SHERU20' : '',
+              paymentMethod: state.paymentMethod
+            })
+          });
+
+          const data = await res.json();
+          if (!res.ok) {
+            throw new Error(data.error || 'Failed to initiate payment order.');
+          }
+
+          if (data.paymentUrl) {
+            window.location.href = data.paymentUrl;
+            return;
+          }
+          if (data.upiIntent) {
+            startUpiIntentFlow(data);
+            return;
+          }
+
+          throw new Error('Payment gateway did not return a payment link or UPI intent. Check /api/create-order configuration.');
+        } catch (err) {
+          showCheckoutError(err.message || 'Unable to start payment. Please try again.');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+
+      checkReturnedPayment();
+
+      document.getElementById('copy-license-btn').addEventListener('click', () => {
+        const key = document.getElementById('issued-license-key').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(key).catch(() => {});
+        }
+        showToast(`License Key ${key} copied!`);
+      });
+    });
+  </script>
+</body>
+</html>

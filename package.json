@@ -1,0 +1,9 @@
+{
+  "name": "nexora-sheru-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "5,000+ Sheru Bhai Reels Store with Vercel Serverless Payment Integration",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

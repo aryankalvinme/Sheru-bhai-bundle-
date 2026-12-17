@@ -1,0 +1,76 @@
+import crypto from "crypto";
+
+// Vercel पर raw body लेने के लिए config
+export const config = {
+  api: {
+    bodyParser: false,
+  },
+};
+
+function getRawBody(req) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    req.on("data", (chunk) => chunks.push(chunk));
+    req.on("end", () => resolve(Buffer.concat(chunks)));
+    req.on("error", reject);
+  });
+}
+
+function verifySignature(rawBodyBuffer, signatureHeader, secret) {
+  if (!signatureHeader || !secret) return false;
+
+  const computedHex = crypto
+    .createHmac("sha256", secret)
+    .update(rawBodyBuffer)
+    .digest("hex");
+
+  const computedBase64 = crypto
+    .createHmac("sha256", secret)
+    .update(rawBodyBuffer)
+    .digest("base64");
+
+  const provided = String(signatureHeader).replace(/^sha256=/i, "").trim();
+
+  const matchHex =
+    provided.length === computedHex.length &&
+    crypto.timingSafeEqual(Buffer.from(provided), Buffer.from(computedHex));
+
+  const matchBase64 =
+    provided.length === computedBase64.length &&
+    crypto.timingSafeEqual(Buffer.from(provided), Buffer.from(computedBase64));
+
+  return matchHex || matchBase64;
+}
+
+export default async function handler(req, res) {
+  if (req.method !== "POST") {
+    return res.status(405).json({ ok: false, error: "Method not allowed" });
+  }
+
+  try {
+    const secret = process.env.PAYZAPI_WEBHOOK_SECRET;
+    if (!secret) {
+      return res.status(500).json({ ok: false, error: "Webhook secret not set" });
+    }
+
+    const rawBody = await getRawBody(req);
+    const signature =
+      req.headers["x-fangateway-signature"] ||
+      req.headers["X-FanGateway-Signature"];
+
+    const isValid = verifySignature(rawBody, signature, secret);
+    if (!isValid) {
+      return res.status(401).json({ ok: false, error: "Invalid signature" });
+    }
+
+    const payload = JSON.parse(rawBody.toString("utf8") || "{}");
+
+    // यहाँ आप order_id या payment status के हिसाब से आगे का काम कर सकते हैं
+    // जैसे: console.log("Verified payment:", payload);
+
+    return res.status(200).json({ ok: true, received: true });
+  } catch (err) {
+    console.error("Webhook error:", err);
+    return res.status(400).json({ ok: false, error: "Bad request" });
+  }
+}
